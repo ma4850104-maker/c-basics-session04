@@ -1,0 +1,16 @@
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\bin\Debug\net10.0\Assignment Session4.exe
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\bin\Debug\net10.0\Assignment Session4.deps.json
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\bin\Debug\net10.0\Assignment Session4.runtimeconfig.json
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\bin\Debug\net10.0\Assignment Session4.runtimeconfig.dev.json
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\bin\Debug\net10.0\Assignment Session4.dll
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\bin\Debug\net10.0\Assignment Session4.pdb
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\Assignment Session4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\Assignment Session4.AssemblyInfoInputs.cache
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\Assignment Session4.AssemblyInfo.cs
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\Assignment Session4.csproj.CoreCompileInputs.cache
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\Assignment Session4.dll
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\refint\Assignment Session4.dll
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\Assignment Session4.pdb
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\Assignment Session4.genruntimeconfig.cache
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\ref\Assignment Session4.dll
+C:\Users\Ragab\source\repos\Assignment Session4\Assignment Session4\obj\Debug\net10.0\Assignme.53F86FC8.Up2Date
